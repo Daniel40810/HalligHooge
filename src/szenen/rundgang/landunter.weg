@@ -1,4 +1,4 @@
-# Rundgang (X3, Werkbuch HalligHooge 148): erzeugt von com.dan.steuerhaus.rundgang.RundgangBau (--wege) aus landunter.rundgang am 2026-11-28T15:51:21Z. Nicht von Hand ändern: die Quelle ändern und --wege neu rechnen.
+# Rundgang (X3, Werkbuch HalligHooge 148): erzeugt von com.dan.steuerhaus.rundgang.RundgangBau (--wege) aus landunter.rundgang am 2026-11-28T20:18:05Z. Nicht von Hand ändern: die Quelle ändern und --wege neu rechnen.
 # rundgang.tempo = 5.00; auge = 1.70; wasser = 2.90; boot = 1.00
 # strecke.k = von; nach; Weg m; Luftlinie m; auf Wegen (Anteil); verbunden; Dauer s; Auge über Boden kleinst m; größter Abstand der Schlüsselbilder m; größtes Tempo m/s
 Regiebuch: Landunter mit dem Boot
@@ -218,9 +218,9 @@ Fahrt: Landunter mit dem Boot · 3
 1:54 470637.77 6047416.03 3.90 nhn 242.00 -2.00 60.00
 1:56 470628.76 6047411.74 3.90 nhn 234.54 -2.00 60.00
 1:58 470619.66 6047407.63 3.90 nhn 177.06 -2.00 60.00
-2:00 470622.68 6047401.12 3.90 nhn 145.67 -2.00 60.00
-2:02 470627.86 6047392.60 3.90 nhn 148.64 -2.00 60.00
-2:04 470632.94 6047383.99 3.90 nhn 152.33 -2.00 60.00
+2:00 470622.68 6047401.12 3.91 nhn 145.67 -2.00 60.00
+2:02 470627.86 6047392.60 3.95 nhn 148.64 -2.00 60.00
+2:04 470632.94 6047383.99 3.94 nhn 152.33 -2.00 60.00
 2:06 470638.49 6047375.69 3.90 nhn 210.81 -2.00 60.00
 2:08 470634.94 6047371.34 3.90 nhn 260.56 -2.00 60.00
 2:10 470625.08 6047369.74 4.31 nhn 260.78 -2.00 60.00
