@@ -270,5 +270,6 @@ Wortlaut aus `src/szenen/Hooge.steuerhaus`, in der App unter F1:
 - Pegel: PEGELONLINE, Wasserstraßen- und Schifffahrtsverwaltung des Bundes (WSV), DL-DE Zero 2.0
 - Wind an Land: Quelle: Deutscher Wetterdienst (CC BY 4.0)
 - Küste und Szene: © OpenStreetMap-Mitwirkende (ODbL 1.0); Natural Earth (gemeinfrei)
+- Baumkurrenkutter: „Trawler BOA Activity G“ von ZapupaNekra (sketchfab.com/3d-models/trawler-boa-activity-g-f371d3fedf104d76bc4ffeb918a41af3), CC BY 4.0; verändert (Maßstab, Atlas der Texturen, Netz und Bäume nur beim Fischen). Das Modell liegt nur lokal in `daten/modelle/trawler` (gebaut mit `Renderer/tools/trawler/trawler_netz.py`), nicht im Git
 
 `Werkbuch.pdf` ist die erste Fassung des Werkbuchs, nach dem das Projekt in Stufen gebaut wurde.

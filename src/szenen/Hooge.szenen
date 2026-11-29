@@ -191,6 +191,13 @@ ansicht.kutter.richtung         = 328
 ansicht.kutter.neigung          = -3
 ansicht.kutter.bildwinkel       = 40
 
+ansicht.trawler.name            = Baumkurrenkutter vor Anker (T1)
+ansicht.trawler.ort             = 471470 6049650                # 120 m südöstlich des Ankerplatzes
+ansicht.trawler.hoehe           = 4 nhn
+ansicht.trawler.richtung        = 325
+ansicht.trawler.neigung         = -2
+ansicht.trawler.bildwinkel      = 40
+
 ansicht.tonne.name              = Tonne Ho 7 am Fahrwasser
 ansicht.tonne.ort               = 472060 6048470
 ansicht.tonne.hoehe             = 3 nhn
@@ -225,6 +232,14 @@ ansicht.bord_kutter.richtung    = 0
 ansicht.bord_kutter.neigung     = -4
 ansicht.bord_kutter.bildwinkel  = 60
 ansicht.bord_kutter.bord        = kutter
+
+ansicht.bord_trawler.name       = An Bord des Baumkurrenkutters (T1)
+ansicht.bord_trawler.ort        = 471400 6049790
+ansicht.bord_trawler.hoehe      = 9 nhn
+ansicht.bord_trawler.richtung   = 0
+ansicht.bord_trawler.neigung    = -10
+ansicht.bord_trawler.bildwinkel = 70
+ansicht.bord_trawler.bord       = trawler -1.2 0 10.8         # über dem Dach des Ruderhauses, Blick nach vorn über Galgen und Bäume [G]
 
 ansicht.bord_faehre.name        = An Bord der Hilligenlei
 ansicht.bord_faehre.ort         = 471325 6048035
@@ -314,6 +329,19 @@ schwimmer.kutter.ort            = 471380 6048345
 schwimmer.kutter.kurs           = 180
 schwimmer.kutter.fest           = anker 471380 6048320 30       # Anker Ost Nord, Kette (m); seit S7d 175 m neben dem Weg der Fähre
 
+# Seit T1 (Werkbuch HalligHooge 189, F306–F310): ein Baumkurrenkutter (Eurokutter, Netz „Trawler BOA Activity G“ von
+# ZapupaNekra, Sketchfab, CC BY 4.0; tools/trawler/trawler_netz.py, nur lokal in ${daten}\modelle). Er schleppt bei Tag
+# (06:00 bis 17:00 UTC, Wind unter 14 m/s) mit 1,5 m/s (knapp 3 kn) auf einem Rundkurs in der Norderaue und liegt sonst
+# vor Anker in der Rinne nördlich von Hooge (Grund rund −10 m NHN), Kette 45 m [G]. Fehlt das Modell, kommt das Netz
+# schlicht aus Schiffbau (Meldung im Protokoll).
+schwimmer.trawler.art           = baumkurrenkutter
+schwimmer.trawler.name          = Baumkurrenkutter
+schwimmer.trawler.ort           = 471400 6049790
+schwimmer.trawler.kurs          = 270
+schwimmer.trawler.fest          = anker 471400 6049750 45       # Anker Ost Nord, Kette (m)
+schwimmer.trawler.modell        = ${daten}\modelle\trawler\trawler.netz
+schwimmer.trawler.fischen       = Hooge.route_fischerei 06:00 17:00 1.5   # Rundkurs, von bis (UTC), Fahrt (m/s)
+
 # Seit S7e2 (Seegang Werkbuch 101, SF150 A): der Adler-Express (Adler-Schiffe, Nordstrand–Amrum–Hooge, 42 × 8 m, 24 kn).
 # Fahrplan 2026 (Faltblatt der Adler-Schiffe): an Hooge 13:20 (von Amrum), ab Hooge 18:30 (nach Nordstrand), Ortszeit, täglich
 # 28.3.–1.11. Er liegt mit dem Bug am Pierkopf des Fährpersonenanlegers (OSM node 292269503, Achse nach 346° [G]), kommt auf
@@ -356,7 +384,7 @@ szenario.ruhig.archiv           = ${daten}\_p6\archiv_ruhig
 szenario.ruhig.beginn           = 2026-10-30T07:30:00Z
 szenario.ruhig.zeitraffer       = 300
 szenario.ruhig.ansicht          = westspitze
-szenario.ruhig.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.ruhig.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 
 # Sturmflut: Hochwasser 12:20 UTC am Deich, Landunter in der Nacht (Scheitel 23:45 UTC, +2,97 m NHN).
 szenario.sturm.name             = Sturmflut, 25.10.2026
@@ -364,7 +392,7 @@ szenario.sturm.archiv           = ${daten}\_p6\archiv
 szenario.sturm.beginn           = 2026-10-25T10:00:00Z
 szenario.sturm.zeitraffer       = 300
 szenario.sturm.ansicht          = westspitze
-szenario.sturm.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.sturm.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 
 # Sturmflut mit Seegang (P8b): dasselbe Wetter, dazu der Seegang aus physics.waves (Rand aus ERA5) im Bild (Stufe 2).
 szenario.seegang.name           = Sturmflut mit Seegang, 25.10.2026
@@ -372,7 +400,7 @@ szenario.seegang.archiv         = ${daten}\_p8c\archiv
 szenario.seegang.beginn         = 2026-10-25T10:00:00Z
 szenario.seegang.zeitraffer     = 300
 szenario.seegang.ansicht        = brandung
-szenario.seegang.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.seegang.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 
 # Ruhiger Tag mit Seegang (P8b): Dünung aus der Nordsee bei wenig Wind.
 szenario.ruhigsee.name          = Ruhiger Tag mit Seegang, 30.10.2026
@@ -380,7 +408,7 @@ szenario.ruhigsee.archiv        = ${daten}\_p8c\archiv_ruhig
 szenario.ruhigsee.beginn        = 2026-10-30T07:30:00Z
 szenario.ruhigsee.zeitraffer    = 300
 szenario.ruhigsee.ansicht       = westspitze
-szenario.ruhigsee.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten schwimmer
+szenario.ruhigsee.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten schwimmer trawler
 
 # Sturmflut mit Sediment (P9b): dazu Schwebstoff, Rippel und Schlick aus physics.sediment; die Trübung des Wassers folgt
 # dem Schwebstoff am Ort. G3 ist hier das Fenster O 462–476 km (F82 A), der Japsand liegt ganz darin.
@@ -389,7 +417,7 @@ szenario.sediment.archiv        = ${daten}\_p9b\archiv
 szenario.sediment.beginn        = 2026-10-25T10:00:00Z
 szenario.sediment.zeitraffer    = 300
 szenario.sediment.ansicht       = prielmuendung
-szenario.sediment.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.sediment.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.sediment.schwebstoff   = 20            # g/m³ außerhalb des Fensters von G3 (der Hintergrund am Rand des Sediments)
 
 # Ruhiger Tag mit Sediment (P9b): Niedrigwasser 09:40 UTC; die Rippel liegen bis gegen Mittag trocken.
@@ -398,7 +426,7 @@ szenario.ruhigsed.archiv        = ${daten}\_p9b\archiv_ruhig
 szenario.ruhigsed.beginn        = 2026-10-30T11:00:00Z
 szenario.ruhigsed.zeitraffer    = 300
 szenario.ruhigsed.ansicht       = rippel
-szenario.ruhigsed.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.ruhigsed.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.ruhigsed.schwebstoff   = 20
 
 # Xaver (P13a, F145 A): Orkantief Xaver, drei Sturmfluttiden; der Scheitel am 6.12. gegen 03 Uhr UTC (Hooge Anleger
@@ -408,7 +436,7 @@ szenario.xaver.archiv           = ${daten}\_p13\archiv_xaver
 szenario.xaver.beginn           = 2013-12-05T12:30:00Z
 szenario.xaver.zeitraffer       = 300
 szenario.xaver.ansicht          = landunter_hanswarft
-szenario.xaver.schwimmer        = hilligenlei kutter tonnen pricken treibgut enten
+szenario.xaver.schwimmer        = hilligenlei kutter tonnen pricken treibgut enten trawler
 szenario.xaver.schwebstoff      = 20
 
 # Live: der Lauf rechnet neben dem Bild, aus der Ruhe mit 3 h Anlauf; die Physik begrenzt den Zeitraffer (rund 125).
@@ -418,7 +446,7 @@ szenario.live.stufen            = G0 | G1 | G2 G3
 szenario.live.fenster3          = 600 850 500 400      # G3 als Fenster um Hooge: i0 j0 ni nj
 szenario.live.zeitraffer        = 100
 szenario.live.ansicht           = vogelblick
-szenario.live.schwimmer         = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.live.schwimmer         = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 
 # Seit P9c (12.10): Japsand von oben (seit Steuerhaus W1 eigener Schlüssel japsand_oben: vorher überschrieb er die Ansicht japsand am Boden); ein Jahr Morphologie in drei Läufen (Kette vom 18.11.2026); live mit Sediment
 ansicht.japsand_oben.name            = Japsand von oben
@@ -433,7 +461,7 @@ szenario.morpho.archiv          = ${daten}\_p9c\archiv_m1a
 szenario.morpho.beginn          = 2026-10-14T00:00:00Z
 szenario.morpho.zeitraffer      = 1800
 szenario.morpho.ansicht         = japsand_oben
-szenario.morpho.schwimmer       = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.morpho.schwimmer       = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morpho.schwebstoff     = 20
 
 szenario.morpho2.name           = Ein Jahr Morphologie, zweites Halbjahr (17.–19.10.2026, Boden mal 60)
@@ -441,7 +469,7 @@ szenario.morpho2.archiv         = ${daten}\_p9c\archiv_m1b
 szenario.morpho2.beginn         = 2026-10-17T00:00:00Z
 szenario.morpho2.zeitraffer     = 1800
 szenario.morpho2.ansicht        = japsand_oben
-szenario.morpho2.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.morpho2.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morpho2.schwebstoff    = 20
 
 szenario.morphosturm.name       = Ein Jahr Morphologie, Sturm (25./26.10.2026, Boden mal 4)
@@ -449,7 +477,7 @@ szenario.morphosturm.archiv     = ${daten}\_p9c\archiv_m2
 szenario.morphosturm.beginn     = 2026-10-25T06:00:00Z
 szenario.morphosturm.zeitraffer = 600
 szenario.morphosturm.ansicht    = japsand_oben
-szenario.morphosturm.schwimmer  = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.morphosturm.schwimmer  = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morphosturm.schwebstoff = 20
 
 szenario.livesed.name           = Live mit Sediment ab 29.10.2026, 03:00 UTC
@@ -458,7 +486,7 @@ szenario.livesed.stufen         = G0 | G1 | G2 G3
 szenario.livesed.fenster3       = 600 850 500 400
 szenario.livesed.zeitraffer     = 100
 szenario.livesed.ansicht        = vogelblick
-szenario.livesed.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.livesed.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.livesed.sediment       = an
 
 
@@ -480,7 +508,7 @@ szenario.kimmung.archiv         = ${daten}\_p9c\archiv_m1b
 szenario.kimmung.beginn         = 2026-10-18T08:00:00Z
 szenario.kimmung.zeitraffer     = 60
 szenario.kimmung.ansicht        = fernglas
-szenario.kimmung.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.kimmung.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.kimmung.schwebstoff    = 20
 
 # P10c (Flugsand): Sandfegen auf dem hohen Sand am Südrand der Szene, 17.10.2026 abends bei Nordnordostwind.
@@ -498,7 +526,7 @@ szenario.flugsand.archiv        = ${daten}\_p9c\archiv_m1b
 szenario.flugsand.beginn        = 2026-10-17T15:40:00Z
 szenario.flugsand.zeitraffer    = 10
 szenario.flugsand.ansicht       = sandfegen
-szenario.flugsand.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten
+szenario.flugsand.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.flugsand.schwebstoff   = 20
 
 # Brandung (P13c, F160 A): Brecher an der Hanswarft im Landunter (Auge 2 m über dem Wasser, 60 m vor dem Westhang der
