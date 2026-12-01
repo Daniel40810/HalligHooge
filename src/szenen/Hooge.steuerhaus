@@ -3,7 +3,7 @@
 
 app.titel          = HalligHooge
 app.unterzeile     = Gezeiten, Priele und Landunter um die Hallig
-app.version        = 2.7
+app.version        = 2.9
 app.logo           = HARBOR
 app.icon           = HalligHooge.png
 app.szenen         = Hooge.szenen
@@ -61,6 +61,29 @@ katalog.ansichten.5 = Japsand und Brandung: japsand, japsand_oben, brandung, bra
 katalog.ansichten.6 = Überblick: vogelblick, fernglas
 katalog.ansichten.7 = Schiffe und Tonnen: anleger_see, faehre, kutter, trawler, tonne, kielwasser, bord_kutter, bord_trawler, bord_faehre
 katalog.ansichten.8 = Kutschen: kutschen_anleger, kutschen_hanswarft, bock
+# seit FG1 (Werkbuch HalligHooge 192): zu Fuß (Ansichten mit gang = 1); überall sonst setzt die Taste G dort ab, wohin man schaut
+katalog.ansichten.9 = Zu Fuß: fuss_anleger, fuss_faehre, fuss_hanswarft, fuss_kirchwarft, fuss_westspitze, fuss_landunter
+
+# Zu Fuß (FG1, Werkbuch HalligHooge 192; F317–F323): die Person. Auge über dem Boden (m); Größe (m) und Masse (kg) für die
+# Grenze des Stands im strömenden Wasser nach Abt u. a. 1989 (1,80 m und 75 kg: 1,37 m²/s). gang.kopf: Vorgabe der
+# Kopfbewegung (an, aus); der Schalter im Menü Szene › Zu Fuß merkt sich in den Einstellungen.
+gang.auge    = 1.70
+gang.groesse = 1.80
+gang.masse   = 75
+gang.kopf    = an
+# seit FG2 (Werkbuch HalligHooge 194; F327–F330). Rad (Taste R): Tempo auf ebenem Weg (m/s) [G], Auge über dem Boden (m) [G].
+# Mitfahren (Taste F): Reichweite bis zum Bock eines Pferdebusses, der an einem Halt steht (m) [G]; bis zur Rampe einer Fähre
+# oder des Adler-Express am Anleger, wenn man auf dem Anleger steht (m) [G]. Tafel eines Orts des Atlas beim Gehen: sie
+# erscheint näher als gang.tafel.naehe (m) [G], einmal je Besuch; der Besuch endet weiter als gang.tafel.weg (m) [G]; sie
+# bleibt gang.tafel.dauer (s) [G]. gang.tafel: Vorgabe des Schalters im Menü Szene › Zu Fuß (an, aus).
+gang.rad.tempo         = 5.0
+gang.rad.auge          = 1.90
+gang.bock.reichweite   = 8
+gang.schiff.reichweite = 15
+gang.tafel             = an
+gang.tafel.naehe       = 60
+gang.tafel.weg         = 100
+gang.tafel.dauer       = 20
 
 # Vorschaubilder (--vorschau): Szenario und Zeit (UTC) je Ansicht; ohne Eintrag das erste Szenario zu seinem Beginn
 vorschau.ansicht.landunter_hanswarft  = sturm 2026-10-25T23:30:00Z
@@ -78,7 +101,7 @@ vorschau.szenario.schneesturm         = 2026-10-30T15:20:00Z
 vorschau.szenario.gewitter            = 2026-10-30T14:50:00Z
 # seit Seegang S7d2: Schiffe und Tonnen (die Fähre fährt nach der Tide: am 30.10. Ankunft rund 12:45 UTC); in diesen
 # Ansichten laufen die Schwimmer vor dem Bild 10 s (Ansichten an Bord immer)
-vorschau.schwimmer                    = hafen, anleger_see, faehre, kutter, trawler, tonne, kielwasser
+vorschau.schwimmer                    = hafen, anleger_see, faehre, kutter, trawler, tonne, kielwasser, fuss_faehre
 vorschau.ansicht.anleger_see          = seegang 2026-10-25T13:30:00Z
 vorschau.ansicht.faehre               = ruhigsee 2026-10-30T13:30:00Z
 vorschau.ansicht.kutter               = ruhigsee 2026-10-30T13:30:00Z
@@ -94,6 +117,13 @@ vorschau.ansicht.bord_trawler         = ruhig 2026-10-30T10:00:00Z
 vorschau.ansicht.kutschen_anleger     = ruhig 2026-10-30T12:26:00Z
 vorschau.ansicht.kutschen_hanswarft   = ruhig 2026-10-30T12:58:00Z
 vorschau.ansicht.bock                 = ruhig 2026-10-30T12:37:00Z
+# seit FG1: zu Fuß am ruhigen Tag, auf dem Ringdeich im Landunter
+vorschau.ansicht.fuss_anleger         = ruhig 2026-10-30T12:30:00Z
+vorschau.ansicht.fuss_faehre          = ruhig 2026-10-30T12:46:00Z
+vorschau.ansicht.fuss_hanswarft       = ruhig 2026-10-30T13:00:00Z
+vorschau.ansicht.fuss_kirchwarft      = ruhig 2026-10-30T13:00:00Z
+vorschau.ansicht.fuss_westspitze      = ruhig 2026-10-30T15:00:00Z
+vorschau.ansicht.fuss_landunter       = sturm 2026-10-25T23:30:00Z
 
 # Motivsuche für die Regiebücher (Teil C, Werkbuch HalligHooge 134, F226 A): je Szenario die Ansichten der Kontaktbögen;
 # hinter „@“ die Ebenen des Messblicks (partikel, lic, linien). Optional .bereich = von bis (UTC), sonst das ganze Archiv.

@@ -294,6 +294,60 @@ ansicht.bock.neigung            = -4
 ansicht.bock.bildwinkel         = 70
 ansicht.bock.kutsche            = 1
 
+# Seit FG1 (Werkbuch HalligHooge 192): zu Fuß. gang = 1 setzt einen Fußgänger am Ort ab (Auge 1,70 m über dem Boden,
+# gang.auge im Manifest); Richtung, Neigung und Bildwinkel sind der erste Blick. W A S D gehen, Umschalt zügig, Maus
+# oder Pfeiltasten schauen, G oder Esc beendet. Die Orte liegen auf Wegen oder Deichen, wo man stehen kann [G].
+ansicht.fuss_anleger.name       = Zu Fuß vom Anleger
+ansicht.fuss_anleger.ort        = 471329 6047924      # Asphalt am Kutschenplatz
+ansicht.fuss_anleger.hoehe      = 1.7 boden
+ansicht.fuss_anleger.richtung   = 231                 # zur Backenswarft
+ansicht.fuss_anleger.neigung    = -3
+ansicht.fuss_anleger.bildwinkel = 60
+ansicht.fuss_anleger.gang       = 1
+
+ansicht.fuss_hanswarft.name       = Zu Fuß auf der Hanswarft
+ansicht.fuss_hanswarft.ort        = 470910 6046614    # Klinker oben auf der Warft
+ansicht.fuss_hanswarft.hoehe      = 1.7 boden
+ansicht.fuss_hanswarft.richtung   = 15                # den Klinkerweg entlang (nach Westen steht gleich ein Haus)
+ansicht.fuss_hanswarft.neigung    = -3
+ansicht.fuss_hanswarft.bildwinkel = 60
+ansicht.fuss_hanswarft.gang       = 1
+
+ansicht.fuss_kirchwarft.name       = Zu Fuß an der Kirchwarft
+ansicht.fuss_kirchwarft.ort        = 470545 6047380   # Betonweg nördlich der Kirche
+ansicht.fuss_kirchwarft.hoehe      = 1.7 boden
+ansicht.fuss_kirchwarft.richtung   = 180              # zur Halligkirche
+ansicht.fuss_kirchwarft.neigung    = -3
+ansicht.fuss_kirchwarft.bildwinkel = 60
+ansicht.fuss_kirchwarft.gang       = 1
+
+ansicht.fuss_westspitze.name       = Zu Fuß auf dem Deich der Westspitze
+ansicht.fuss_westspitze.ort        = 468292 6047691   # Grasweg auf der Krone des Sommerdeichs
+ansicht.fuss_westspitze.hoehe      = 1.7 boden
+ansicht.fuss_westspitze.richtung   = 259              # über den Japsand
+ansicht.fuss_westspitze.neigung    = -3
+ansicht.fuss_westspitze.bildwinkel = 60
+ansicht.fuss_westspitze.gang       = 1
+
+ansicht.fuss_landunter.name       = Zu Fuß auf dem Ringdeich der Hanswarft (Landunter)
+ansicht.fuss_landunter.ort        = 470850 6046542.5  # Krone des Ringdeichs, 5,9 m NHN; nach Südwesten die Fenne bei 1,5 m
+ansicht.fuss_landunter.hoehe      = 1.7 boden
+ansicht.fuss_landunter.richtung   = 215
+ansicht.fuss_landunter.neigung    = -4
+ansicht.fuss_landunter.bildwinkel = 60
+ansicht.fuss_landunter.gang       = 1
+
+# seit FG2 (Werkbuch HalligHooge 194, F329 A): auf dem Deck des Fähranlegers (bau/koerper.bin, 2,60 m NHN), 14 m vor der Rampe
+# der Hilligenlei; liegt sie dort (nach Fahrplan um das Hochwasser bei Tag), geht es mit F an Bord. Die Höhe in m NHN: Unter
+# dem Deck hat das Gelände keinen Wert; zu Fuß bestimmt ohnehin der Gehblick das Auge (Deck + 1,70 m).
+ansicht.fuss_faehre.name       = Zu Fuß auf dem Fähranleger
+ansicht.fuss_faehre.ort        = 471312 6048004
+ansicht.fuss_faehre.hoehe      = 4.3 nhn
+ansicht.fuss_faehre.richtung   = 21                # zur Rampe der Fähre
+ansicht.fuss_faehre.neigung    = -3
+ansicht.fuss_faehre.bildwinkel = 60
+ansicht.fuss_faehre.gang       = 1
+
 # ---------------------------------------------------------------- Kutschen
 
 # Seit K3 (Werkbuch HalligHooge 181, F293–F299 A): drei Pferdebusse (Fuhrservice auf der Backenswarft, Remise am
