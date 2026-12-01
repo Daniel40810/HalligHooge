@@ -348,6 +348,16 @@ ansicht.fuss_faehre.neigung    = -3
 ansicht.fuss_faehre.bildwinkel = 60
 ansicht.fuss_faehre.gang       = 1
 
+# Seit FG3 (Werkbuch 196): am Fuß des Sommerdeichs an der Westspitze, vor dem Watt. Nach Westen liegt der Priel am Deich
+# (Sohle bei -1,3 m NHN), dahinter steigt das Sandwatt bis zum Japsand (1,2 m NHN, 1,6 km). Trocken um Niedrigwasser.
+ansicht.fuss_watt.name       = Zu Fuß am Watt vor der Westspitze
+ansicht.fuss_watt.ort        = 468283 6047691
+ansicht.fuss_watt.hoehe      = 1.7 boden
+ansicht.fuss_watt.richtung   = 252              # zum Japsand
+ansicht.fuss_watt.neigung    = -3
+ansicht.fuss_watt.bildwinkel = 60
+ansicht.fuss_watt.gang       = 1
+
 # ---------------------------------------------------------------- Kutschen
 
 # Seit K3 (Werkbuch HalligHooge 181, F293–F299 A): drei Pferdebusse (Fuhrservice auf der Backenswarft, Remise am

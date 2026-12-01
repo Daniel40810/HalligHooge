@@ -3,7 +3,7 @@
 
 app.titel          = HalligHooge
 app.unterzeile     = Gezeiten, Priele und Landunter um die Hallig
-app.version        = 2.9
+app.version        = 2.10
 app.logo           = HARBOR
 app.icon           = HalligHooge.png
 app.szenen         = Hooge.szenen
@@ -62,7 +62,7 @@ katalog.ansichten.6 = Überblick: vogelblick, fernglas
 katalog.ansichten.7 = Schiffe und Tonnen: anleger_see, faehre, kutter, trawler, tonne, kielwasser, bord_kutter, bord_trawler, bord_faehre
 katalog.ansichten.8 = Kutschen: kutschen_anleger, kutschen_hanswarft, bock
 # seit FG1 (Werkbuch HalligHooge 192): zu Fuß (Ansichten mit gang = 1); überall sonst setzt die Taste G dort ab, wohin man schaut
-katalog.ansichten.9 = Zu Fuß: fuss_anleger, fuss_faehre, fuss_hanswarft, fuss_kirchwarft, fuss_westspitze, fuss_landunter
+katalog.ansichten.9 = Zu Fuß: fuss_anleger, fuss_faehre, fuss_hanswarft, fuss_kirchwarft, fuss_westspitze, fuss_watt, fuss_landunter
 
 # Zu Fuß (FG1, Werkbuch HalligHooge 192; F317–F323): die Person. Auge über dem Boden (m); Größe (m) und Masse (kg) für die
 # Grenze des Stands im strömenden Wasser nach Abt u. a. 1989 (1,80 m und 75 kg: 1,37 m²/s). gang.kopf: Vorgabe der
@@ -84,6 +84,10 @@ gang.tafel             = an
 gang.tafel.naehe       = 60
 gang.tafel.weg         = 100
 gang.tafel.dauer       = 20
+# Seit FG3 (Werkbuch 196, F335 A, F338 A): gang.wind – der Wind bremst von vorn und schiebt von hinten, ab 20 m/s am Kopf
+# geht die Person gebückt (an, aus). gang.ton – Tritte nach dem Boden, Waten, das Rad (an, aus).
+gang.wind              = an
+gang.ton               = an
 
 # Vorschaubilder (--vorschau): Szenario und Zeit (UTC) je Ansicht; ohne Eintrag das erste Szenario zu seinem Beginn
 vorschau.ansicht.landunter_hanswarft  = sturm 2026-10-25T23:30:00Z
@@ -123,6 +127,7 @@ vorschau.ansicht.fuss_faehre          = ruhig 2026-10-30T12:46:00Z
 vorschau.ansicht.fuss_hanswarft       = ruhig 2026-10-30T13:00:00Z
 vorschau.ansicht.fuss_kirchwarft      = ruhig 2026-10-30T13:00:00Z
 vorschau.ansicht.fuss_westspitze      = ruhig 2026-10-30T15:00:00Z
+vorschau.ansicht.fuss_watt            = ruhig 2026-10-30T09:45:00Z
 vorschau.ansicht.fuss_landunter       = sturm 2026-10-25T23:30:00Z
 
 # Motivsuche für die Regiebücher (Teil C, Werkbuch HalligHooge 134, F226 A): je Szenario die Ansichten der Kontaktbögen;
