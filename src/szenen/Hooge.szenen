@@ -385,6 +385,7 @@ szenario.ruhig.beginn           = 2026-10-30T07:30:00Z
 szenario.ruhig.zeitraffer       = 300
 szenario.ruhig.ansicht          = westspitze
 szenario.ruhig.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten trawler
+szenario.ruhig.wetter           = datei wetter\ruhig.wetter     # seit Wetter W5c: ohne Morgennebel (vorher Ruhige Tage, W4)
 
 # Sturmflut: Hochwasser 12:20 UTC am Deich, Landunter in der Nacht (Scheitel 23:45 UTC, +2,97 m NHN).
 szenario.sturm.name             = Sturmflut, 25.10.2026
@@ -393,6 +394,7 @@ szenario.sturm.beginn           = 2026-10-25T10:00:00Z
 szenario.sturm.zeitraffer       = 300
 szenario.sturm.ansicht          = westspitze
 szenario.sturm.schwimmer        = hilligenlei kutter adler tonnen pricken treibgut enten trawler
+szenario.sturm.wetter           = lage STURM      # der Wind kommt aus dem Archiv (WF30 A)
 
 # Sturmflut mit Seegang (P8b): dasselbe Wetter, dazu der Seegang aus physics.waves (Rand aus ERA5) im Bild (Stufe 2).
 szenario.seegang.name           = Sturmflut mit Seegang, 25.10.2026
@@ -401,6 +403,7 @@ szenario.seegang.beginn         = 2026-10-25T10:00:00Z
 szenario.seegang.zeitraffer     = 300
 szenario.seegang.ansicht        = brandung
 szenario.seegang.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
+szenario.seegang.wetter         = lage STURM
 
 # Ruhiger Tag mit Seegang (P8b): Dünung aus der Nordsee bei wenig Wind.
 szenario.ruhigsee.name          = Ruhiger Tag mit Seegang, 30.10.2026
@@ -409,6 +412,7 @@ szenario.ruhigsee.beginn        = 2026-10-30T07:30:00Z
 szenario.ruhigsee.zeitraffer    = 300
 szenario.ruhigsee.ansicht       = westspitze
 szenario.ruhigsee.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten schwimmer trawler
+szenario.ruhigsee.wetter        = datei wetter\ruhig.wetter
 
 # Sturmflut mit Sediment (P9b): dazu Schwebstoff, Rippel und Schlick aus physics.sediment; die Trübung des Wassers folgt
 # dem Schwebstoff am Ort. G3 ist hier das Fenster O 462–476 km (F82 A), der Japsand liegt ganz darin.
@@ -419,6 +423,7 @@ szenario.sediment.zeitraffer    = 300
 szenario.sediment.ansicht       = prielmuendung
 szenario.sediment.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.sediment.schwebstoff   = 20            # g/m³ außerhalb des Fensters von G3 (der Hintergrund am Rand des Sediments)
+szenario.sediment.wetter        = lage STURM
 
 # Ruhiger Tag mit Sediment (P9b): Niedrigwasser 09:40 UTC; die Rippel liegen bis gegen Mittag trocken.
 szenario.ruhigsed.name          = Ruhiger Tag mit Sediment, 30.10.2026
@@ -428,6 +433,7 @@ szenario.ruhigsed.zeitraffer    = 300
 szenario.ruhigsed.ansicht       = rippel
 szenario.ruhigsed.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.ruhigsed.schwebstoff   = 20
+szenario.ruhigsed.wetter        = datei wetter\ruhig.wetter
 
 # Xaver (P13a, F145 A): Orkantief Xaver, drei Sturmfluttiden; der Scheitel am 6.12. gegen 03 Uhr UTC (Hooge Anleger
 # 4,00 m NHN laut LKN-SH). Archiv aus Lauf A2: Kette G0–G3 mit Seegang und Sediment, 5.12. 06 Uhr bis 6.12. 18 Uhr UTC.
@@ -438,6 +444,28 @@ szenario.xaver.zeitraffer       = 300
 szenario.xaver.ansicht          = landunter_hanswarft
 szenario.xaver.schwimmer        = hilligenlei kutter tonnen pricken treibgut enten trawler
 szenario.xaver.schwebstoff      = 20
+szenario.xaver.wetter           = lage ORKAN
+
+# Seit Wetter W4 (Wetter-Werkbuch 7, WF29 A): zwei Wetterszenen. Wasserstand und Seegang aus dem ruhigen Tag mit Seegang
+# (30.10.2026, Archiv P8c), das Wetter aus der Regie; ihr Wind treibt Wasser, Seegang am Auge, Bewuchs, Kutschen und Ton
+# (WF30 A). Schnee liegt auf Wiesen, Reetdächern und Halmen, Regen zieht Ringe auf dem Wasser (WF33 A).
+szenario.schneesturm.name       = Schneesturm über Hooge
+szenario.schneesturm.archiv     = ${daten}\_p8c\archiv_ruhig
+szenario.schneesturm.beginn     = 2026-10-30T07:00:00Z
+szenario.schneesturm.zeitraffer = 120
+szenario.schneesturm.ansicht    = hanswarft_haeuser
+szenario.schneesturm.schwimmer  = hilligenlei kutter tonnen pricken treibgut enten trawler
+szenario.schneesturm.wetter     = Ein Schneesturm
+szenario.schneesturm.wetter.wind = regie
+
+szenario.gewitter.name          = Gewitter über Hooge
+szenario.gewitter.archiv        = ${daten}\_p8c\archiv_ruhig
+szenario.gewitter.beginn        = 2026-10-30T13:00:00Z
+szenario.gewitter.zeitraffer    = 60
+szenario.gewitter.ansicht       = westspitze
+szenario.gewitter.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
+szenario.gewitter.wetter        = datei wetter\gewitter.wetter
+szenario.gewitter.wetter.wind   = regie
 
 # Live: der Lauf rechnet neben dem Bild, aus der Ruhe mit 3 h Anlauf; die Physik begrenzt den Zeitraffer (rund 125).
 szenario.live.name              = Live ab 29.10.2026, 03:00 UTC
@@ -447,6 +475,7 @@ szenario.live.fenster3          = 600 850 500 400      # G3 als Fenster um Hooge
 szenario.live.zeitraffer        = 100
 szenario.live.ansicht           = vogelblick
 szenario.live.schwimmer         = hilligenlei kutter adler tonnen pricken treibgut enten trawler
+# ohne Zeile wetter: die Vorgabe live (WF28 A), der Wind der Regie treibt das Bild, die Physik rechnet mit ERA5
 
 # Seit P9c (12.10): Japsand von oben (seit Steuerhaus W1 eigener Schlüssel japsand_oben: vorher überschrieb er die Ansicht japsand am Boden); ein Jahr Morphologie in drei Läufen (Kette vom 18.11.2026); live mit Sediment
 ansicht.japsand_oben.name            = Japsand von oben
@@ -463,6 +492,7 @@ szenario.morpho.zeitraffer      = 1800
 szenario.morpho.ansicht         = japsand_oben
 szenario.morpho.schwimmer       = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morpho.schwebstoff     = 20
+szenario.morpho.wetter          = aus             # 1800-facher Zeitraffer: ohne Wetter
 
 szenario.morpho2.name           = Ein Jahr Morphologie, zweites Halbjahr (17.–19.10.2026, Boden mal 60)
 szenario.morpho2.archiv         = ${daten}\_p9c\archiv_m1b
@@ -471,6 +501,7 @@ szenario.morpho2.zeitraffer     = 1800
 szenario.morpho2.ansicht        = japsand_oben
 szenario.morpho2.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morpho2.schwebstoff    = 20
+szenario.morpho2.wetter         = aus
 
 szenario.morphosturm.name       = Ein Jahr Morphologie, Sturm (25./26.10.2026, Boden mal 4)
 szenario.morphosturm.archiv     = ${daten}\_p9c\archiv_m2
@@ -479,6 +510,7 @@ szenario.morphosturm.zeitraffer = 600
 szenario.morphosturm.ansicht    = japsand_oben
 szenario.morphosturm.schwimmer  = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.morphosturm.schwebstoff = 20
+szenario.morphosturm.wetter     = aus
 
 szenario.livesed.name           = Live mit Sediment ab 29.10.2026, 03:00 UTC
 szenario.livesed.start          = 2026-10-29T03:00:00Z
@@ -510,6 +542,7 @@ szenario.kimmung.zeitraffer     = 60
 szenario.kimmung.ansicht        = fernglas
 szenario.kimmung.schwimmer      = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.kimmung.schwebstoff    = 20
+szenario.kimmung.wetter         = aus             # die Kimmung braucht klare Luft, wie gerechnet
 
 # P10c (Flugsand): Sandfegen auf dem hohen Sand am Südrand der Szene, 17.10.2026 abends bei Nordnordostwind.
 # Der Sand fliegt in diesen Tagen nur vom 17.10., 15:20 UTC, bis zum Regen am 18.10., 06:30 UTC – bei Tageslicht also nur
@@ -528,6 +561,7 @@ szenario.flugsand.zeitraffer    = 10
 szenario.flugsand.ansicht       = sandfegen
 szenario.flugsand.schwimmer     = hilligenlei kutter adler tonnen pricken treibgut enten trawler
 szenario.flugsand.schwebstoff   = 20
+szenario.flugsand.wetter        = aus
 
 # Brandung (P13c, F160 A): Brecher an der Hanswarft im Landunter (Auge 2 m über dem Wasser, 60 m vor dem Westhang der
 # Warft) und an der Steinkante im Westen bei steigendem Wasser (Krone 2,9 m NHN, Wasser um 2,3 m am 5.12. 13:00 MEZ)

@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – seit Wetter W5c (Wetter-Werkbuch 8)
+# Ein ruhiger Herbsttag ohne Morgennebel (Daniel 01.12.2026: die ruhigen Szenen klar, nicht im Nebel; vorher „Ruhige
+# Tage“ mit vier Stunden Seenebel ab Beginn): Hochdruck, am Vormittag ein paar flache Haufenwolken, abends klart es auf.
+# Den Wind gibt das Archiv (ohne Zeile wetter.wind: szene). Gelesen von Hooge.szenen (ruhig, ruhigsee, ruhigsed:
+# szenario.<name>.wetter = datei wetter\ruhig.wetter). Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Hallig Hooge
+# Jahreszeit: HERBST
+# Quelle: APP
+Szenario: Ein ruhiger Herbsttag
+Beginn: 07:30
+Zeitraffer: 300
+Schritt: 2.5 | KLAR | Klarer Herbstmorgen über dem Watt | WIND=3 DIRECTION=150 COVER=1 HIGH=0.3 CLOUD=0 FOG=0 TEMPERATURE=10 HUMIDITY=80 VISIBILITY=30 PRESSURE=1027 | Aussen1
+Schritt: 3 | KLAR | Ein paar flache Haufenwolken | WIND=4 COVER=2.5 TEMPERATURE=13 HUMIDITY=74 | Aussen1
+Schritt: 3.5 | KLAR | Ruhiger Nachmittag | COVER=2 TEMPERATURE=14 | Aussen1
+Schritt: 15 | KLAR | Klarer Abend, sternklare Nacht | WIND=2.5 COVER=0.5 HIGH=0.2 TEMPERATURE=9 HUMIDITY=84 | Aussen1

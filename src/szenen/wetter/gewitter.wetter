@@ -1,0 +1,15 @@
+# Regiebuch der Wetter-Engine (com.dan.weather, Format wie Scenario.parse) – seit Wetter W4 (Wetter-Werkbuch 7, WF29 A)
+# Ein Frontgewitter im Herbst: eine Böenwalze aus Westsüdwest, Wolkenbruch mit Graupel, Blitz und Donner, danach klart es auf.
+# Gelesen von Hooge.szenen (szenario.gewitter.wetter = datei wetter\gewitter.wetter). Schritt: Stunden | Lage | Text | Größen | Blick
+# Ort: Hallig Hooge
+# Jahreszeit: HERBST
+# Quelle: APP
+Szenario: Ein Gewitter über Hooge
+Beginn: 13:00
+Zeitraffer: 60
+Schritt: 0.75 | AUFZIEHEND | Türme im Westen, die Luft wird schwül | WIND=6 DIRECTION=200 COVER=4 HIGH=0.6 CLOUD=0 TEMPERATURE=15 HUMIDITY=82 VISIBILITY=25 | Aussen1
+Schritt: 0.5 | AUFZIEHEND | Die Wand rückt über das Watt heran | WIND=8 COVER=6.5 CLOUD=4 THUNDER=1 | Drohne
+Schritt: 0.35 | GEWITTER | Die Böenwalze erreicht Hooge | WIND=19 DIRECTION=250 RAIN=6 THUNDER=2 VISIBILITY=4 TEMPERATURE=12 | Aussen1
+Schritt: 0.5 | GEWITTER | Wolkenbruch mit Graupel, Blitz und Donner | RAIN=28 THUNDER=4 VISIBILITY=1.2 HAIL=0.15 | Aussen1
+Schritt: 0.75 | GEWITTER | Das Gewitter zieht nach Osten ab | WIND=11 RAIN=6 THUNDER=2 VISIBILITY=6 HAIL=0 | Aussen1
+Schritt: 1.25 | AUFKLAREND | Es klart auf über dem Watt | WIND=8 DIRECTION=280 COVER=3 CLOUD=0 RAIN=0 THUNDER=0 VISIBILITY=30 TEMPERATURE=11 | Regenbogen

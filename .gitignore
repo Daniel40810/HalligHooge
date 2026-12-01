@@ -22,6 +22,7 @@
 # Zugangsdaten: nie ins Git (Vorlagen: db.properties.example, USER.sql.example)
 /db/db.properties
 /db/USER.sql
+/db/WETTER.sql
 
 # Liste aller Objekte der lokalen Datenbank aus der Projektvorlage (F265 A): bleibt lokal
 /db/Objecte_nach_Schema.sql

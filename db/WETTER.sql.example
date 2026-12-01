@@ -1,0 +1,9 @@
+BEGIN
+    -- Oracle21C
+	-- Servicename: "PDBORCL"
+    -- ROLE: "DB_CONNECT"
+	-- Schema anlegen (Schemaname, Password)
+	-- Vorlage: nach WETTER.sql kopieren und das Passwort eintragen. WETTER.sql steht in .gitignore und kommt nie ins Git.
+	-- Danach als Admin WETTER_RECHTE.sql ausführen (Rechte, Quota, öffentliche Synonyme wie bei MDSYS).
+		manage_user('WETTER', '<Passwort>');
+END;

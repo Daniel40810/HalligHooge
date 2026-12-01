@@ -72,6 +72,10 @@ vorschau.ansicht.rippel               = ruhigsed 2026-10-30T10:00:00Z
 vorschau.ansicht.abend                = ruhig 2026-10-30T15:00:00Z
 vorschau.ansicht.fernglas             = kimmung 2026-10-18T08:00:00Z
 vorschau.ansicht.sandfegen            = flugsand 2026-10-17T15:40:00Z
+# seit Wetter W5a (Wetter-Werkbuch 8): jedes Bild mit dem Wetter seiner Szene; die Zeit (UTC) des Bilds eines Szenarios
+# (ohne Eintrag sein Beginn) – der Schneesturm, wenn er losbricht, das Gewitter im Wolkenbruch
+vorschau.szenario.schneesturm         = 2026-10-30T15:20:00Z
+vorschau.szenario.gewitter            = 2026-10-30T14:50:00Z
 # seit Seegang S7d2: Schiffe und Tonnen (die Fähre fährt nach der Tide: am 30.10. Ankunft rund 12:45 UTC); in diesen
 # Ansichten laufen die Schwimmer vor dem Bild 10 s (Ansichten an Bord immer)
 vorschau.schwimmer                    = hafen, anleger_see, faehre, kutter, trawler, tonne, kielwasser
