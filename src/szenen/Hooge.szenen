@@ -60,6 +60,16 @@ ansicht.brandung.richtung       = 265
 ansicht.brandung.neigung        = -3
 ansicht.brandung.bildwinkel     = 55
 
+# Rand des Japsands (WH4, Werkbuch Wellenstudio 13, WSF36 A): wie die Brandung, 1070 m weiter seewärts. Am 25.10.2026 um
+# 12:30 UTC (Sturmflut mit Seegang) steigt Hs dort von 0,3 m über dem Sand auf 2,3 m draußen; die Mitte des Abfalls
+# (1,3 m) liegt 150 m vor dem Auge (gesucht von lauf.demo.StudioFensterCheck aus den Netzen des Seegangs)
+ansicht.japsand_rand.name       = Rand des Japsands
+ansicht.japsand_rand.ort        = 465234 6047207
+ansicht.japsand_rand.hoehe      = 8 nhn
+ansicht.japsand_rand.richtung   = 265
+ansicht.japsand_rand.neigung    = -3
+ansicht.japsand_rand.bildwinkel = 55
+
 # Sediment (P9b): von oben auf die Enge zwischen Japsand und Norderoogsand, wo der Ebbstrom Sand aufnimmt
 ansicht.prielmuendung.name      = Prielmündung im Ebbstrom
 ansicht.prielmuendung.ort       = 466600 6043700
